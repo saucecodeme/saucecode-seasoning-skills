@@ -102,9 +102,9 @@ export function StoreFirestore() {
         </header>
 
         <ol className="ml-8 my-4 list-disc text-sm">
-          <li>Fetch with body in Typescript</li>
+          <li>HTTP request with a payload (Non-semantics way)</li>
           <li>Store data in Firestore using writeBatch</li>
-          <li>Handle FormData professionally</li>
+          <li>Handle FormData in TypeScript</li>
           <li>Accessibility features improvement</li>
         </ol>
 

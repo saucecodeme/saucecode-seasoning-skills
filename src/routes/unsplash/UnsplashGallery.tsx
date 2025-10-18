@@ -109,12 +109,12 @@ export function UnsplashGallery() {
       </header>
 
       <ol className="ml-8 my-4 list-disc text-sm">
-        <li>Fetch stored photos from Firestore using Bun</li>
-        <li>Create custom Hook to keep track of search params</li>
+        <li>Request photos from backend (Client-Server Model/API Call)</li>
+        <li>Create custom Hook to keep track of URL search params</li>
         <li>Using Grid layout to create a complex gallery style</li>
         <li>
-          Implement a few concepts of Tailwind arbitrary variants (In a
-          non-sense way)
+          Implement a few concepts of Tailwind arbitrary variants (Non-sense
+          way)
         </li>
       </ol>
 

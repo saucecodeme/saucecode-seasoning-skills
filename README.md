@@ -1,21 +1,25 @@
-# bun-react-tailwind-template
+# saucecode
 
-To install dependencies:
+Seasoning my skills by regularly practicing my every thought :\
 
-```bash
-bun install
-```
+### Store Unsplah photos to Firestore
 
-To start a development server:
++Bun / +API / +Firestore / +A11y
+- HTTP request with a payload (Non-semantics way)
+- Store data in Firestore using writeBatch
+- Handle FormData in TypeScript
+- Accessibility features improvement
 
-```bash
-bun dev
-```
+### Unsplash Gallery
 
-To run for production:
++Grid / +API / +Firestore / +Tailwind CSS
+- Request photos from backend (Client-Server Model/API Call)
+- Create custom Hook to keep track of URL search params
+- Using Grid layout to create a complex gallery style
+- Implement a few concepts of Tailwind arbitrary variants (Non-sense way)
 
-```bash
-bun start
-```
+### Unsplash Gallery with Motion
 
-This project was created using `bun init` in bun v1.3.0. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
++Motion / +CSS / +Tailwind CSS
+- Using LayoutId props to create seamless motion effects between two elements
+- Using initial and animate props to create simple motion
